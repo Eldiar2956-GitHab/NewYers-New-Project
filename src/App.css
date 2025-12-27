@@ -1,0 +1,139 @@
+*{
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+body{
+  background-image: url('./assets/Rectangle\ 19.png');
+  width:100%;
+  height:100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding:0;
+  overflow-x: hidden;
+  font-family: "Italianno";
+}
+h1{
+  display: block;
+  justify-content: center;
+  align-items: center;
+}
+.umagesBetci{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.imgleft{
+  position: absolute;
+  left:0;
+  width: 425px;
+  height: 405px;
+  top: -42px;
+  left: -60px;
+  opacity:1;
+}
+.imgright{
+  width: 425px;
+  height: 405px;
+  position: absolute;
+  right: 0;
+  top: -22px;
+  left: 1150px;
+  opacity: 1;
+}
+.text{
+  width: 580px;
+  height: 400px;
+  top: 216px;
+  left: 365px;
+  opacity: 0;
+  opacity: 1;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 40.03%, #C7F4FF 100%);
+  display: block;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10em;
+  margin-left: 2em;
+}
+.Logo{
+  margin-top:30px;
+}
+h1{
+  color: black;
+  font-family: "Italianno";
+}
+.Haping{
+  font-size:72px;
+  font-weight: 400;
+  margin-top:10px;
+  /* margin-bottom:1em; */
+}
+.boxsText{
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  align-items: center;
+}
+.manchoGift{
+    position: absolute;
+    top: 28em;
+    left:2em;
+    width: 360px;
+    height: auto;
+    transform: rotate(-361.23deg);
+    opacity: 1;
+}
+.mancho{
+    transform: rotate(0deg);
+    opacity: 1;
+    position: absolute;
+    top: 26em;
+    right:7%;
+    width: 300px;
+    height: auto;
+
+}
+.Btn{
+  display: inline-flex;
+  width:300px;
+  height:40px;
+  background-color:#D61E21;
+  font-size:40px;
+  font-weight: 400;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+  &:hover{
+    color: #D61E21;
+    background-color: #C7F4FF;
+    border:2px solid black;;
+  }
+  
+}
+.Zagalovoc,span{
+  margin-top:2em;
+  text-align: center;
+  font-family: normal;
+  font-weight: 400;
+  font-size:44px;
+}
+span{
+  color: rgba(15, 118, 240, 1);
+}
+nav{
+  display: block;
+  margin-left:-2em;
+}
+p{
+  color: black;
+  font-size:18px;
+  font-weight: 400;
+  text-align: center;
+  margin-top:10px;
+}
